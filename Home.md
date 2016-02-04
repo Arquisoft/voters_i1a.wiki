@@ -1,5 +1,5 @@
 
-Participants:
+# Participants:
 
 * Ivan Franco
 * Marcos Chacon
