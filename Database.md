@@ -16,5 +16,5 @@ The SQL code to create the tables is the following:
 
 Inserted a user as example.
 
-INSERT INTO USERS
-VALUES (1, 'John', '123456789', 'john@gmail.com', 'johnrocks', '123');
+`INSERT INTO USERS
+`VALUES (1, 'John', '123456789', 'john@gmail.com', 'johnrocks', '123');
